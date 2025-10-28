@@ -1,242 +1,94 @@
-/* 🌸 Style Utama untuk Website Bunga Cinta Aska Pradana 🌸 */
-
-/* ========== BAGIAN DASAR ========== */
-body {
-  font-family: 'Poppins', sans-serif;
-  background-color: #fff5f8;
-  color: #333;
-  text-align: center;
+/* Reset beberapa default browser */
+* {
   margin: 0;
   padding: 0;
+  box-sizing: border-box;
+  font-family: 'Roboto', sans-serif;
 }
 
-/* ========== HEADER & NAVIGASI ========== */
-header {
-  background-color: #ff80aa;
-  color: white;
-  padding: 20px;
-  border-radius: 0 0 25px 25px;
-  box-shadow: 0 3px 10px rgba(255, 128, 170, 0.4);
-}
-
-header h1 {
-  margin-bottom: 10px;
-  font-size: 28px;
-}
-
-nav a {
-  color: white;
-  margin: 0 10px;
-  text-decoration: none;
-  font-weight: bold;
-  transition: color 0.2s ease-in-out;
-}
-
-nav a:hover {
-  color: #ffe6ef;
-  text-decoration: underline;
-}
-
-/* ========== KONTEN UTAMA ========== */
-main {
-  padding: 30px;
-}
-
-/* ========== HALAMAN BERANDA ========== */
-main p {
-  font-size: 16px;
+body {
+  background-color: #fff8f0;
+  color: #333;
   line-height: 1.6;
 }
 
-/* ========== HALAMAN ABOUT ========== */
-.about {
-  background-color: #ffe6ef;
-  padding: 30px;
-  border-radius: 20px;
-  width: 80%;
-  margin: 30px auto;
-  box-shadow: 0 0 10px rgba(255, 128, 170, 0.4);
+header {
+  background-color: #ffdde1;
+  padding: 20px 0;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
 }
 
-.profile-photo {
-  width: 200px;
-  height: 200px;
-  border-radius: 50%;
-  border: 4px solid #ff80aa;
-  margin-bottom: 20px;
-}
-
-/* ========== HALAMAN HOBBY ========== */
-.hobby {
-  background-color: #fff0f5;
-  padding: 40px;
-  border-radius: 20px;
-  width: 85%;
-  margin: 30px auto;
-  box-shadow: 0 0 10px rgba(255, 128, 170, 0.3);
-}
-
-.hobby h2 {
-  color: #ff4081;
-  margin-bottom: 20px;
-}
-
-.hobby-list {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 25px;
-}
-
-.hobby-item {
-  background-color: #ffe6ef;
-  width: 250px;
-  padding: 20px;
-  border-radius: 15px;
-  box-shadow: 0 0 8px rgba(255, 128, 170, 0.3);
-  transition: transform 0.2s ease-in-out;
-}
-
-.hobby-item:hover {
-  transform: scale(1.05);
-}
-
-.hobby-item img {
-  width: 80px;
-  height: 80px;
-}
-
-.hobby-item h3 {
-  color: #ff6699;
-  margin-top: 10px;
-}
-
-.hobby-item p {
-  font-size: 14px;
-  color: #444;
-}
-
-/* ========== HALAMAN GALLERY ========== */
-.gallery {
-  background-color: #fff0f5;
-  padding: 40px;
-  border-radius: 20px;
-  width: 85%;
-  margin: 30px auto;
-  box-shadow: 0 0 10px rgba(255, 128, 170, 0.3);
-}
-
-.gallery h2 {
-  color: #ff4081;
+header h1 {
+  font-size: 2em;
   margin-bottom: 10px;
 }
 
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+nav a:hover {
+  color: #e91e63;
+}
+
+main {
+  padding: 40px 20px;
+}
+
+.gallery {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.gallery h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 1.8em;
+  color: #e91e63;
+}
+
 .gallery-grid {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 25px;
-  margin-top: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
 }
 
 .gallery-item {
-  background-color: #ffe6ef;
-  border-radius: 15px;
-  padding: 10px;
-  width: 250px;
-  box-shadow: 0 0 8px rgba(255, 128, 170, 0.3);
-  transition: transform 0.2s ease-in-out;
-}
-
-.gallery-item:hover {
-  transform: scale(1.05);
+  background-color: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .gallery-item img {
   width: 100%;
-  border-radius: 10px;
+  display: block;
+  transition: transform 0.3s ease;
 }
 
 .gallery-item p {
-  font-size: 14px;
-  margin-top: 8px;
-  color: #444;
+  text-align: center;
+  padding: 10px 0;
+  font-weight: 500;
 }
 
-/* ========== HALAMAN CONTACT ========== */
-.contact {
-  background-color: #fff0f5;
-  padding: 40px;
-  border-radius: 20px;
-  width: 80%;
-  margin: 30px auto;
-  box-shadow: 0 0 10px rgba(255, 128, 170, 0.3);
+.gallery-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
 }
 
-.contact h2 {
-  color: #ff4081;
-  margin-bottom: 20px;
+.gallery-item:hover img {
+  transform: scale(1.05);
 }
 
-.contact-form {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 10px;
-}
-
-.contact-form label {
-  align-self: flex-start;
-  margin-left: 40px;
-  font-weight: bold;
-  color: #444;
-}
-
-.contact-form input,
-.contact-form textarea {
-  width: 80%;
-  padding: 10px;
-  border: 2px solid #ffb6c1;
-  border-radius: 10px;
-  font-size: 14px;
-}
-
-.contact-form button {
-  background-color: #ff80aa;
-  color: white;
-  border: none;
-  padding: 10px 20px;
-  border-radius: 10px;
-  cursor: pointer;
-  margin-top: 10px;
-  font-weight: bold;
-  transition: background-color 0.2s ease-in-out;
-}
-
-.contact-form button:hover {
-  background-color: #ff6699;
-}
-
-.contact-info {
-  margin-top: 25px;
-  font-size: 14px;
-}
-
-.contact-info a {
-  color: #ff4081;
-  text-decoration: none;
-}
-
-.contact-info a:hover {
-  text-decoration: underline;
-}
-
-/* ========== FOOTER ========== */
 footer {
-  background-color: #ffb6c1;
-  color: white;
-  padding: 10px;
-  border-radius: 25px 25px 0 0;
+  text-align: center;
+  padding: 20px 0;
+  background-color: #ffdde1;
   margin-top: 40px;
-  box-shadow: 0 -2px 10px rgba(255, 128, 170, 0.3);
 }
